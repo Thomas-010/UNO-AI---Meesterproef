@@ -1,0 +1,29 @@
+START
+
+    VRAAG aantal spelers
+
+    ZOLANG aantal spelers niet geldig is
+        GEEF foutmelding
+        VRAAG opnieuw aantal spelers
+    EINDE ZOLANG
+
+    MAAK een UNO-deck
+    HUSSSEL het deck
+
+    DEEL 7 kaarten aan iedere speler
+    LEG een startkaart op de aflegstapel
+
+    HERHAAL
+        LAAT een speler zijn beurt spelen
+
+        ALS de hand van een speler leeg is
+            TOON de scores
+            TOON de winnaar
+            STOP het spel
+        ANDERS
+            GA naar de volgende speler
+        EINDE ALS
+
+    TOTDAT er een winnaar is
+
+EINDE
